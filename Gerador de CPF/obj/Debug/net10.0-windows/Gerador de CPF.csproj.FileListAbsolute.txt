@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\bin\Debug\net10.0-windows\Gerador de CPF.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\bin\Debug\net10.0-windows\Gerador de CPF.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\bin\Debug\net10.0-windows\Gerador de CPF.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\bin\Debug\net10.0-windows\Gerador de CPF.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\bin\Debug\net10.0-windows\Gerador de CPF.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\obj\Debug\net10.0-windows\Gerador de CPF.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\obj\Debug\net10.0-windows\Gerador de CPF.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\obj\Debug\net10.0-windows\Gerador de CPF.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\obj\Debug\net10.0-windows\Gerador de CPF.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\obj\Debug\net10.0-windows\Gerador de CPF.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\obj\Debug\net10.0-windows\refint\Gerador de CPF.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\obj\Debug\net10.0-windows\Gerador de CPF.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\obj\Debug\net10.0-windows\Gerador de CPF.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Gerador de CPF\obj\Debug\net10.0-windows\ref\Gerador de CPF.dll
